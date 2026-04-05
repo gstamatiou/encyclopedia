@@ -1,0 +1,152 @@
+\documentclass[fontsize=8pt, paper=a5,openany]{scrbook}
+
+\usepackage[
+a5paper,
+inner=20mm,
+outer=10mm,
+top=10mm,
+bottom=1cm,
+twoside
+]{geometry}
+
+\usepackage{multicol}
+\usepackage{hyperref}
+\usepackage{makeidx}
+\usepackage{tcolorbox}
+\usepackage{titlesec}
+\usepackage{microtype}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{libertine}
+\usepackage{CJKutf8}
+
+\newtcolorbox{curiositybox}[1]{%
+  colback=gray!5!white,       % Very light gray background
+  colframe=black,             % Black border
+  width=\columnwidth,         % Fits perfectly inside your multicolumn
+  arc=0mm,                    % Sharp corners for a classic look
+  boxrule=0.5pt,              % Thin, elegant border
+  fonttitle=\bfseries\scshape, % Small caps for the title
+  title=#1,                   % The title of the box (Curiosité)
+  left=5pt, right=5pt,        % Padding inside the box
+  top=5pt, bottom=5pt
+}
+
+\setcounter{secnumdepth}{0}
+
+\titleformat{\section}
+{\large\bfseries}
+{}
+{0em}
+{}
+[{\titlerule[0.5pt]}] % This adds the line back under the title
+
+% \titlespacing*{command}{left}{before-sep}{after-sep}[right-sep]
+\titlespacing*{\chapter}{0pt}{-10pt}{10pt}
+\titleformat{\chapter}
+  {\normalfont\huge\bfseries\filcenter} % Centered and Bold
+  {}                                    % Removes "Chapter X" prefix
+  {0pt}                                 % No separation space
+  {}                                    % No code before
+  [{\vspace{0.5ex}\titlerule[0.5pt]}] % Adds a line below the chapter title
+
+\begin{document}
+
+\chapter*{Oignon}
+L'oignon ou ognon (Allium cepa) est une espèce de plantes à fleurs herbacées bisannuelles de la famille des Amaryllidaceae. 
+
+\begin{multicols}{2}
+\begin{center}
+\includegraphics[width=\columnwidth]{oignon.jpg}
+\end{center}
+
+
+\section*{Histoire}
+Les humains cultivent l’oignon depuis au moins 7 000 ans, et son origine se situerait probablement en Asie occidentale ou centrale. Dans l’Égypte antique, l’oignon était particulièrement vénéré et symbolisait la vie éternelle. Les Égyptiens associaient sa forme sphérique et ses couches concentriques à l’éternité, ce qui explique son utilisation fréquente dans les pratiques funéraires. Cette tradition est notamment attestée par la découverte de traces d’oignons placées dans les orbites de Ramsès IV.
+
+L’oignon apparaît également dans la littérature antique : dans l’Odyssey, Homer compare la douceur d’un tissu à la peau sèche d’un oignon. Plus tard, Theopompus jugea cette comparaison « ridicule ». En Inde, lors de la hausse du prix des oignons en 2015, le journal Hindustan Times rapporta la diffusion de nombreuses plaisanteries populaires sur ce sujet.
+
+\section{Santé}
+L’oignon contient plusieurs vitamines et minéraux importants :
+
+Vitamine C, utile au système immunitaire et à l’entretien de la peau et des cheveux
+Folate (vitamine B9), essentiel à la croissance cellulaire et particulièrement important pendant la grossesse
+Vitamine B6, impliquée dans la formation des globules rouges
+Potassium, bénéfique pour la pression artérielle et la santé cardiaque
+
+Il renferme aussi divers composés végétaux :
+
+Anthocyanines (dans les oignons rouges ou violets), pigments antioxydants
+Quercétine, flavonoïde pouvant réduire la pression artérielle
+Composés soufrés, susceptibles de contribuer à la prévention du cancer
+Thiosulfinates, pouvant freiner la croissance de microorganismes nuisibles
+
+Les oignons possèdent des propriétés antioxydantes et anti-inflammatoires marquées.
+
+Des études ont montré qu’une consommation quotidienne de 100 g d’oignons crus peut réduire la glycémie chez des personnes atteintes de Type 2 diabetes. D’autres recherches suggèrent un rôle protecteur contre la perte osseuse liée à l’Osteoporosis, notamment chez les femmes après 50 ans.
+
+Enfin, une consommation plus élevée de légumes du genre Allium, dont l’oignon, est associée à une réduction du risque de certains cancers, notamment du sein et de l’estomac (Cancer).
+
+\section*{Saison}
+Rouge: Janvier, Février, Mars, Juin, Juillet, Août, Septembre, Octobre, Novembre, Décembre\\
+Blanc:  Avril, Mai, Juin, Juillet, Août, Septembre
+
+\section*{Evolution du prix}
+En Inde, lorsque le prix des oignons a fortement augmenté en 2015, le Hindustan Times a rapporté que de nombreuses blagues circulaient à ce sujet. L’une des plus connues reposait sur le jeu de mots qui signifie « Prenez mon amour — donnez-moi des oignons », suggérant avec humour que les oignons étaient devenus plus précieux que l’affection.
+
+
+\textbf{Voir aussi:}
+Comets, Meteoroids
+
+\end{multicols}
+
+\chapter*{Brocoli}
+Brocoli: ce légume-fleur appartient à la famille des choux.
+
+\begin{multicols}{2}
+    \includegraphics[width=0.8\columnwidth]{Brocoli.png}
+\section*{Histoire}
+Le brocoli vient de plantes locales appelées Brassica oleracea, cultivées dans le nord de la Méditerranée dès environ le VIe siècle av. j.c. À l’origine, il provient de variétés anciennes cultivées à l’époque de l’Empire romain, et il a sans doute été amélioré petit à petit grâce à la sélection artificielle (le fait de choisir et cultiver les meilleures plantes) dans le sud de l’Italie ou en Sicile. Le brocoli s’est ensuite répandu en Europe du Nord, puis en Amérique du Nord par des immigrants italiens. Après la Seconde Guerre mondiale, des chercheurs américains et japonais ont créé des hybrides F1 (des croisements de plantes choisis pour obtenir de meilleures qualités). Cela a permis d’augmenter la quantité produite, d’améliorer la qualité, de faire pousser le brocoli plus vite et de l’adapter à différents climats. C’est ainsi qu’on a obtenu les variétés les plus connues aujourd’hui, comme «Premium Crop», «Packman» et «Marathon»… En 2023, plus de quarante variétés sont inscrites au catalogue officiel français.
+
+\section*{Santé}
+Le brocoli cuit, avec une valeur nutritive de 28,7 kcal pour 100 g, est riche en eau (92 \%) et contient des protéines (2,1 g), des glucides (2,8 g) et des lipides (0,5 g). Source de diverses vitamines et minéraux, il est apprécié pour sa richesse en calcium, vitamine C, et fibres, qui favorisent le transit intestinal. En médecine traditionnelle chinoise, le brocoli est considéré comme un aliment neutre (
+\begin{CJK*}{UTF8}{gbsn}
+    平和质
+\end{CJK*} ), c'est-à-dire ni yin, ni yang, il ne risquerait donc pas de déséquilibrer ces aspects. Des études suggèrent que sa consommation régulière peut réduire le risque de certaines infections et cancers, principalement le cancer du côlon, de l'estomac, du rectum et du poumon, grâce à ses fibres, propriétés antioxydants et à ses composés soufrés. De plus, son ingestion est associée à une diminution des risques de maladies cardiovasculaires, notamment chez les femmes ménopausées.
+
+\begin{curiositybox}{Curiosité}
+Dans le calendrier républicain, le brocoli était le nom attribué au 12e jour du cinquième mois.
+\end{curiositybox}
+
+\section*{Saison}
+Juin Juillet Août Septembre Octobre Novembre 
+\end{multicols}
+
+\chapter*{Tomate cerise: L’origine des tomates}
+
+\begin{multicols}{2}
+\section*{Histoire}
+La tomate cerise trouve ses origines dans les formes sauvages de tomate d’Amérique du Sud, notamment Solanum pimpinellifolium et Solanum lycopersicum var. cerasiforme, qui produisent naturellement de petits fruits de la taille d’une cerise. Ces plantes sont originaires de la région andine et des zones côtières du Pérou, de l’Équateur et du nord du Chili. Elles constituent la base génétique de toutes les tomates actuelles. Il est probable que ces petites tomates aient été parmi les premières à être utilisées par l’homme, puis transportées vers le Mexique où leur domestication a eu lieu. 
+La tomate cerise apparaît relativement tôt dans les écrits européens. Dès 1623, le botaniste suisse Caspar Bauhin décrit dans son ouvrage Pinax theatri botanici une variété en grappes ressemblant à des cerises. On pense également que les premières tomates cultivées en Europe après la colonisation de l’Amérique étaient probablement des tomates cerises de couleur jaune.
+À l’époque moderne, la popularité des tomates cerises s’est accrue, notamment aux États-Unis dès le début du XXe siècle, avec une présence dans des recettes à partir des années 1960. Un développement important intervient entre les années 1970 et 1990, lorsque des chercheurs israéliens mettent au point des variétés commerciales plus résistantes et au goût amélioré, comme la Tomaccio. Ces avancées, associées à des programmes de sélection menés dans plusieurs pays, ont contribué à améliorer la qualité, la conservation et la diversité des tomates cerises, favorisant leur diffusion à l’échelle internationale.
+
+\begin{curiositybox}{Curiosité}
+Les lycopènes sont des composés présents dans les tomates cerises ainsi que dans les autres variétés de tomates. Ce sont eux qui donnent au fruit sa couleur rouge caractéristique.    
+\end{curiositybox}
+
+\section*{Saison}
+De Juillet à Octobre    
+\end{multicols}
+
+\chapter*{Pain}
+\begin{multicols}{2}
+\section*{Histoire}
+Le pain, l'un des aliments préparés les plus anciens de l'humanité, trouve ses origines il y a 30 000 ans, comme en témoignent des résidus d'amidon retrouvés sur des roches en Europe et en Australie. Les preuves confirmées de fabrication du pain les plus anciennes remontent à un site vieux de 14 500 ans situé en Jordanie.
+
+Le pain revêt une signification culturelle profonde, dépassant son rôle de simple denrée alimentaire. Dans de nombreuses traditions européennes, particulièrement dans les régions du Nord, du Centre, du Sud et de l'Est, l'offrande de pain et de sel demeure un geste d'hospitalité fondamental envers les invités. Au-delà de cette fonction cérémonielle, le pain fait souvent office de métonymie pour la nourriture et la subsistance en général. Par conséquent, revendiquer du « pain » au sein de mouvements sociaux et politiques symbolise une lutte plus large pour la sécurité économique et la survie. Ce poids symbolique est illustré par le slogan « Du pain, de l'éducation et de la liberté » ; originellement utilisé lors du soulèvement contre la dictature des colonels en Grèce, il a été largement repris durant la crise de la dette grecque et lors d'une manifestation de solidarité à Paris en février 2012.
+    
+\end{multicols}
+
+\printindex
+
+\end{document}
